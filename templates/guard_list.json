@@ -1,0 +1,4 @@
+{
+  "no_touch_zones": [],
+  "system_prompt_inject": "（暂无禁区记录，bugfix 完成后由 update_guard.sh 自动写入）"
+}
